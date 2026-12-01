@@ -1,0 +1,224 @@
+Time resolution is 1 ps
+Note: =================================================================
+Time: 0 ps  Iteration: 0  Process: /tb_lsu_deadlock/stimulus  File: sim/classic/tb_lsu_deadlock.vhd
+Note: >> AVVIO TEST: lsu_deadlock (Ordinamento e Anti-Deadlock LSU)
+Time: 0 ps  Iteration: 0  Process: /tb_lsu_deadlock/stimulus  File: sim/classic/tb_lsu_deadlock.vhd
+Note: =================================================================
+Time: 0 ps  Iteration: 0  Process: /tb_lsu_deadlock/stimulus  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [RUN] program=lsu_deadlock rob=8 alu=4 mul_rs=2 lsu=4 latency=3 queue=4
+Time: 0 ps  Iteration: 0  Process: /tb_lsu_deadlock/stimulus  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [ISSUE] cycle=2 pc=00000000 tag=0
+Time: 35 ns  Iteration: 0  Process: /tb_lsu_deadlock/monitor  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [ISSUE] cycle=3 pc=00000004 tag=1
+Time: 45 ns  Iteration: 0  Process: /tb_lsu_deadlock/monitor  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [ISSUE] cycle=4 pc=00000008 tag=2
+Time: 55 ns  Iteration: 0  Process: /tb_lsu_deadlock/monitor  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [ISSUE] cycle=5 pc=0000000C tag=3
+Time: 65 ns  Iteration: 0  Process: /tb_lsu_deadlock/monitor  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [ISSUE] cycle=6 pc=00000010 tag=4
+Time: 75 ns  Iteration: 0  Process: /tb_lsu_deadlock/monitor  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [CDB] cycle=6 tag=0 val=0 rd=2
+Time: 75 ns  Iteration: 0  Process: /tb_lsu_deadlock/monitor  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [ROB TRACE] COMMIT REG: PC=0x00000000 | rd=x2 | val=0
+Time: 85 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rob/rob_commit_trace_proc  File: rtl/classic/rob.vhd
+Note: [ISSUE] cycle=7 pc=00000014 tag=5
+Time: 85 ns  Iteration: 0  Process: /tb_lsu_deadlock/monitor  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [CDB] cycle=7 tag=2 val=2 rd=1
+Time: 85 ns  Iteration: 0  Process: /tb_lsu_deadlock/monitor  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [COMMIT] cycle=7 type=REG    pc=00000000 tag=0 rd=2 val=0 addr=34 target=00000022
+Time: 85 ns  Iteration: 0  Process: /tb_lsu_deadlock/monitor  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [ISSUE] cycle=8 pc=00000018 tag=6
+Time: 95 ns  Iteration: 0  Process: /tb_lsu_deadlock/monitor  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [ISSUE] cycle=9 pc=0000001C tag=7
+Time: 105 ns  Iteration: 0  Process: /tb_lsu_deadlock/monitor  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [CDB] cycle=9 tag=5 val=1 rd=10
+Time: 105 ns  Iteration: 0  Process: /tb_lsu_deadlock/monitor  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [CDB] cycle=10 tag=1 val=0 rd=3
+Time: 115 ns  Iteration: 0  Process: /tb_lsu_deadlock/monitor  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [ROB TRACE] COMMIT REG: PC=0x00000004 | rd=x3 | val=0
+Time: 125 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rob/rob_commit_trace_proc  File: rtl/classic/rob.vhd
+Note: [CDB] cycle=11 tag=6 val=1 rd=11
+Time: 125 ns  Iteration: 0  Process: /tb_lsu_deadlock/monitor  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [COMMIT] cycle=11 type=REG    pc=00000004 tag=1 rd=3 val=0 addr=2086 target=00000826
+Time: 125 ns  Iteration: 0  Process: /tb_lsu_deadlock/monitor  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [ROB TRACE] COMMIT REG: PC=0x00000008 | rd=x1 | val=2
+Time: 135 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rob/rob_commit_trace_proc  File: rtl/classic/rob.vhd
+Note: [CDB] cycle=12 tag=3 val=3 rd=4
+Time: 135 ns  Iteration: 0  Process: /tb_lsu_deadlock/monitor  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [COMMIT] cycle=12 type=REG    pc=00000008 tag=2 rd=1 val=2 addr=2056 target=00000808
+Time: 135 ns  Iteration: 0  Process: /tb_lsu_deadlock/monitor  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [ROB TRACE] COMMIT REG: PC=0x0000000C | rd=x4 | val=3
+Time: 145 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rob/rob_commit_trace_proc  File: rtl/classic/rob.vhd
+Note: [COMMIT] cycle=13 type=REG    pc=0000000C tag=3 rd=4 val=3 addr=16 target=00000010
+Time: 145 ns  Iteration: 0  Process: /tb_lsu_deadlock/monitor  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [CDB] cycle=14 tag=4 val=3 rd=0
+Time: 155 ns  Iteration: 0  Process: /tb_lsu_deadlock/monitor  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [ROB TRACE] COMMIT MEM: PC=0x00000010 | addr=8 | val=3
+Time: 165 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rob/rob_commit_trace_proc  File: rtl/classic/rob.vhd
+Note: [COMMIT] cycle=15 type=MEM    pc=00000010 tag=4 rd=0 val=3 addr=8 target=00000008
+Time: 165 ns  Iteration: 0  Process: /tb_lsu_deadlock/monitor  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [ROB TRACE] COMMIT REG: PC=0x00000014 | rd=x10 | val=1
+Time: 175 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rob/rob_commit_trace_proc  File: rtl/classic/rob.vhd
+Note: [COMMIT] cycle=16 type=REG    pc=00000014 tag=5 rd=10 val=1 addr=30 target=0000001E
+Time: 175 ns  Iteration: 0  Process: /tb_lsu_deadlock/monitor  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [ROB TRACE] COMMIT REG: PC=0x00000018 | rd=x11 | val=1
+Time: 185 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rob/rob_commit_trace_proc  File: rtl/classic/rob.vhd
+Note: [CDB] cycle=17 tag=7 val=3 rd=5
+Time: 185 ns  Iteration: 0  Process: /tb_lsu_deadlock/monitor  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [COMMIT] cycle=17 type=REG    pc=00000018 tag=6 rd=11 val=1 addr=2082 target=00000822
+Time: 185 ns  Iteration: 0  Process: /tb_lsu_deadlock/monitor  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [ROB TRACE] COMMIT REG: PC=0x0000001C | rd=x5 | val=3
+Time: 195 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rob/rob_commit_trace_proc  File: rtl/classic/rob.vhd
+Note: [COMMIT] cycle=18 type=REG    pc=0000001C tag=7 rd=5 val=3 addr=2080 target=00000820
+Time: 195 ns  Iteration: 0  Process: /tb_lsu_deadlock/monitor  File: sim/classic/tb_lsu_deadlock.vhd
+Note: [DUMP RF BEGIN]
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x0 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x1 = 2
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x2 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x3 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x4 = 3
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x5 = 3
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x6 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x7 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x8 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x9 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x10 = 1
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x11 = 1
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x12 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x13 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x14 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x15 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x16 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x17 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x18 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x19 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x20 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x21 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x22 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x23 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x24 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x25 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x26 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x27 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x28 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x29 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x30 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [HW DUMP REG] x31 = 0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [DUMP RF END]
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_rf/dump_proc  File: rtl/classic/register_file.vhd
+Note: [DUMP RAM BEGIN]
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=0 val=2
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=4 val=3
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=8 val=3
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=12 val=5
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=16 val=6
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=20 val=7
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=24 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=28 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=32 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=36 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=40 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=44 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=48 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=52 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=56 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=60 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=64 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=68 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=72 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=76 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=80 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=84 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=88 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=92 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=96 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=100 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=104 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=108 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=112 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=116 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=120 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [HW DUMP MEM] addr=124 val=0
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [DUMP RAM END]
+Time: 315 ns  Iteration: 0  Process: /tb_lsu_deadlock/uut/u_data_mem/line__39  File: rtl/classic/data_mem.vhd
+Note: [SIM COMPLETE] program=lsu_deadlock commits=8 cycles=18
+Time: 340 ns  Iteration: 0  Process: /tb_lsu_deadlock/stimulus  File: sim/classic/tb_lsu_deadlock.vhd
+Note: =================================================================
+Time: 340 ns  Iteration: 0  Process: /tb_lsu_deadlock/stimulus  File: sim/classic/tb_lsu_deadlock.vhd
+Note: >> SIMULAZIONE COMPLETATA: lsu_deadlock
+Time: 340 ns  Iteration: 0  Process: /tb_lsu_deadlock/stimulus  File: sim/classic/tb_lsu_deadlock.vhd
+Note: >> Cicli effettivi di lavoro: 18
+Time: 340 ns  Iteration: 0  Process: /tb_lsu_deadlock/stimulus  File: sim/classic/tb_lsu_deadlock.vhd
+Note: >> Commit registrati: 8
+Time: 340 ns  Iteration: 0  Process: /tb_lsu_deadlock/stimulus  File: sim/classic/tb_lsu_deadlock.vhd
+Note: >> Tutti i segnali sono rimasti stabili durante la fase finale di idle.
+Time: 340 ns  Iteration: 0  Process: /tb_lsu_deadlock/stimulus  File: sim/classic/tb_lsu_deadlock.vhd
+Note: =================================================================
+Time: 340 ns  Iteration: 0  Process: /tb_lsu_deadlock/stimulus  File: sim/classic/tb_lsu_deadlock.vhd
+$stop called at time : 340 ns : File "sim/classic/tb_lsu_deadlock.vhd" Line 127
