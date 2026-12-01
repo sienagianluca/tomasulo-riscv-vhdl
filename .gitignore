@@ -1,0 +1,13 @@
+/build/
+/.Xil/
+/xsim.dir/
+*.jou
+*.log
+*.pb
+*.str
+*.wdb
+*.dcp
+*.bit
+*.ltx
+__pycache__/
+/sim/programs/*.hex
