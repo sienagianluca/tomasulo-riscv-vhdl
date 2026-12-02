@@ -53,4 +53,4 @@ python3 golden_model/golden_model.py --program lsu_deadlock \
 
 The [verification guide](docs/verification.md) covers the other testbenches and how to interpret the traces. The [ZedBoard guide](docs/zedboard.md) explains how to build and use the demo.
 
-Academic project developed by **Gianluca Siena and Riccardo Danei** and supervisioned by **Marcello Barbirotta**.
+Academic project developed by **Gianluca Siena and Riccardo Danei** and supervised by **Marcello Barbirotta**.
